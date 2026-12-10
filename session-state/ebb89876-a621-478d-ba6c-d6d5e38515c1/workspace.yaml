@@ -1,0 +1,23 @@
+id: ebb89876-a621-478d-ba6c-d6d5e38515c1
+cwd: C:\Users\t7n2\Documents\Repos\Data_Platform_Power_BI
+git_root: C:\Users\t7n2\Documents\Repos\Data_Platform_Power_BI
+repository: timocom/Data-Platform/dataplatform-powerbi
+host_type: ado
+branch: create-new-duplicate-semantic-model
+client_name: vscode-agent-host
+last_client_name: vscode-agent-host
+name: |-
+  /VS Code Synced Data:migrate-customizations Selected harness: Copilot (agent-host-copilotcli)
+  Migration telemetry flow: 362a38fa-64a9-4b39-87a6-b907bfa5887c
+
+  Customizations that need migration:
+  - promptFiles: prompt (user): vscode-userdata:/c:/Users/t7n2/AppData/Roaming/Code/User/prompts/azurecosmosdb-datamodeling.prompt.md
+
+  Valid target folders reported by the selected harness:
+  - skill (user, skills): file:///c:/Users/t7n2/.agents/skills
+  - skill (workspace, skills): file:///c:/Users/t7n2/.copil...
+user_named: false
+summary_count: 0
+fork_count: 0
+created_at: 2026-11-17T07:58:30.396Z
+updated_at: 2026-11-17T07:58:37.973Z

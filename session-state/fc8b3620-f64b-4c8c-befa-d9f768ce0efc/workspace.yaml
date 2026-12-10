@@ -1,0 +1,14 @@
+id: fc8b3620-f64b-4c8c-befa-d9f768ce0efc
+cwd: c:\Users\t7n2\Documents\Repos\Data_Platform_Power_BI
+git_root: C:\Users\t7n2\Documents\Repos\Data_Platform_Power_BI
+repository: timocom/Data-Platform/dataplatform-powerbi
+host_type: ado
+branch: DEV
+client_name: vscode-agent-host
+last_client_name: vscode-agent-host
+name: "Set up a new Fabric App project called \"Sprint Planning\".\r\n\r\n1. Run: npm create @microsoft/rayfin@latest -- \"Sprint Planning\" --template blankapp --workspace \"WS_DataAnalytics_Feature_Sprint_Planning\"\r\n2. Open the scaffolded project directory\r\n3. Explore the project structure and understand the Rayfin app framework\r\n4. Run npm run dev\r\n5. Make changes to the app based on my instructions\r\n6. When ready, deploy with: npx rayfin up"
+user_named: false
+summary_count: 10
+fork_count: 0
+created_at: 2026-11-26T08:29:25.923Z
+updated_at: 2026-12-02T14:51:06.411Z
